@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini UI Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <section>
+        <h2>Inputs</h2>
+        <input type="text" class="input-field" placeholder="Enter some text">
+        <input type="text" class="input-field input-valid" value="valid text">
+        <input type="text" class="input-field input-invalid" value="invalid text">
+    </section>
+
+    <section>
+        <h2>Check boxes</h2>
+        <label class="toggle-container toggle-green">
+            <input type="checkbox" class="toggle-input" checked>
+            <span class="toggle-slider"></span> Subscribe
+        </label>
+        <label class="toggle-container toggle-red">
+            <input type="checkbox" class="toggle-input" checked>
+            <span class="toggle-slider"></span> Subscribe
+        </label>
+    </section>
+
+    <section>
+        <h2>Radio buttons</h2>
+        <span style="margin-right: 10px;">Gender:</span>
+        <label class="radio-container">
+            <input type="radio" name="gender" class="radio-input" checked> Male
+        </label>
+        <label class="radio-container">
+            <input type="radio" name="gender" class="radio-input"> Female
+        </label>
+    </section>
+
+    <section>
+        <h2>Buttons</h2>
+        <button class="btn btn-green">Active</button>
+        <button class="btn btn-green">Hover</button>
+        <button class="btn btn-red">Danger</button>
+        <button class="btn btn-red">Hover</button>
+        <button class="btn btn-disabled" disabled>Disabled</button>
+        
+        <button class="btn btn-green btn-round">+</button>
+        <button class="btn btn-red btn-round">-</button>
+    </section>
+
+    <section>
+        <h2>Text area</h2>
+        <textarea class="textarea-field" placeholder="Enter some text..."></textarea>
+    </section>
+</div>
+
+</body>
+</html>
